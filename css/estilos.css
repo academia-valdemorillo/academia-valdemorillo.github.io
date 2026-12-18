@@ -56,9 +56,9 @@ h2.display { font-size: clamp(40px, 5.8vw, 80px); margin-bottom: 0.55em; }
   font-size: clamp(15px, 1.5vw, 18px); font-weight: 700; letter-spacing: 0.07em; text-transform: uppercase; line-height: 1.2;
   transform: rotate(-1.5deg); box-shadow: 3px 3px 0 var(--marino);
 }
-.antetitulo::before { content: ""; flex: none; width: 30px; height: 30px; border-radius: 50%; background: var(--marino) url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24'%3E%3Cpath d='M12 3c.6 4.6 2.4 6.4 7 7-4.6.6-6.4 2.4-7 7-.6-4.6-2.4-6.4-7-7 4.6-.6 6.4-2.4 7-7z' fill='%23F9BE16'/%3E%3C/svg%3E") center / 18px no-repeat; }
+.antetitulo::before { content: ""; flex: none; width: 30px; height: 30px; border-radius: 50%; background: var(--marino) url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24'%3E%3Cpath d='M4 18.5 5.2 8l4.3 4.4L12 5.5l2.5 6.9L18.8 8 20 18.5z' stroke-linejoin='round' fill='%23F9BE16'/%3E%3C/svg%3E") center / 18px no-repeat; }
 .marino .antetitulo { box-shadow: 3px 3px 0 var(--rojo); }
-.marino .antetitulo::before { background-color: var(--rojo-boton); background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24'%3E%3Cpath d='M12 3c.6 4.6 2.4 6.4 7 7-4.6.6-6.4 2.4-7 7-.6-4.6-2.4-6.4-7-7 4.6-.6 6.4-2.4 7-7z' fill='%23FBF5EA'/%3E%3C/svg%3E"); }
+.marino .antetitulo::before { background-color: var(--rojo-boton); background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24'%3E%3Cpath d='M4 18.5 5.2 8l4.3 4.4L12 5.5l2.5 6.9L18.8 8 20 18.5z' stroke-linejoin='round' fill='%23FBF5EA'/%3E%3C/svg%3E"); }
 @media (max-width: 560px) { .antetitulo { font-size: 14px; letter-spacing: 0.05em; padding-right: 16px; } .antetitulo::before { width: 26px; height: 26px; background-size: 15px; } }
 .amarillo-texto { color: var(--amarillo); }
 .cabeza-seccion { max-width: 860px; margin-bottom: clamp(40px, 5vw, 64px); }
@@ -479,3 +479,41 @@ mark { background: none; color: var(--rojo-tinta); font-weight: 600; }
 .pie-nav { display: flex; flex-wrap: wrap; gap: 8px 22px; list-style: none; margin: 0; padding: 0; font-weight: 600; }
 .preguntas { margin-top: clamp(40px, 6vw, 64px); }
 @media (max-width: 560px) { .boton.cta svg { display: none; } .menu-boton { padding: 0 11px; min-height: 46px; } }
+
+/* ===== Paleta sobria: crema y azul; rojo solo para reservar, amarillo en detalles ===== */
+.antetitulo { background: var(--marino); color: var(--crema); box-shadow: none; transform: none; padding: 7px 18px 7px 12px; gap: 8px; }
+.antetitulo::before { width: 20px; height: 20px; background-color: transparent; background-size: 20px; }
+.marino .antetitulo { background: var(--crema); color: var(--marino); box-shadow: none; }
+.marino .antetitulo::before { background-color: transparent; background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24'%3E%3Cpath d='M4 18.5 5.2 8l4.3 4.4L12 5.5l2.5 6.9L18.8 8 20 18.5z' stroke-linejoin='round' fill='%23E72F31'/%3E%3C/svg%3E"); }
+@media (max-width: 560px) { .antetitulo { padding: 6px 14px 6px 10px; } .antetitulo::before { width: 17px; height: 17px; background-size: 17px; } }
+
+/* Portada: tarjetas claras, el color solo en el icono */
+.mosaico .t-amarillo a, .mosaico .t-rojo a, .mosaico .t-marino a, .mosaico .t-crema a { background: #fff8ee; color: var(--marino); box-shadow: 0 5px 0 var(--marino); }
+.mosaico .t-marino a:hover, .mosaico a:hover { box-shadow: 0 8px 0 var(--marino); }
+.mosaico svg.ico { width: 58px; height: 58px; padding: 12px; border-radius: 50%; }
+.mosaico .t-amarillo svg.ico { background: #FCE7A8; color: var(--marino); }
+.mosaico .t-rojo svg.ico { background: #F8D3D3; color: var(--rojo-tinta); }
+.mosaico .t-marino svg.ico { background: #D9E2EF; color: var(--marino); }
+.mosaico .t-crema svg.ico { background: var(--crema-2); color: var(--marino); }
+.mosaico span { color: var(--tinta-suave); }
+.mosaico .ir { border-color: var(--marino); }
+
+/* Etapas: peldaños claros con una franja de color arriba */
+.p1, .p2, .p3 { background: #fff8ee; color: var(--marino); border: 2.5px solid var(--marino); border-top-width: 10px; }
+.p1 { border-top-color: var(--amarillo); } .p2 { border-top-color: var(--rojo); } .p3 { border-top-color: var(--marino); }
+.p2 .peldano-icono, .p3 .peldano-icono { background: var(--marino); color: var(--amarillo); }
+.p2 .peldano-franja { background: var(--marino); color: var(--crema); }
+.peldano > p { color: var(--tinta-suave); }
+.peldano::after { opacity: .08; }
+
+/* Horario: franjas claras con acento lateral */
+.franjas .f1, .franjas .f2, .franjas .f3 { background: #fff8ee; color: var(--marino); border: 2.5px solid var(--marino); border-left-width: 10px; }
+.franjas .f1 { border-left-color: var(--amarillo); } .franjas .f2 { border-left-color: var(--rojo); } .franjas .f3 { border-left-color: var(--marino); }
+.f-nota { color: var(--tinta-suave); opacity: 1; }
+.regla { color: var(--tinta-suave); }
+.dato { border-color: var(--marino); background: #fff8ee; }
+.dato p { color: var(--tinta-suave); }
+.dato .dato-titulo { color: var(--rojo-tinta); }
+.dato .dato-grande { color: var(--marino); }
+.dias-semana li { background: var(--crema-2); border: 2px solid var(--marino); }
+@media (max-width: 720px) { .franjas .f1, .franjas .f2, .franjas .f3 { border-radius: 18px; } }
