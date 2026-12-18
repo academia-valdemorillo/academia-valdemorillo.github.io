@@ -517,3 +517,12 @@ mark { background: none; color: var(--rojo-tinta); font-weight: 600; }
 .dato .dato-grande { color: var(--marino); }
 .dias-semana li { background: var(--crema-2); border: 2px solid var(--marino); }
 @media (max-width: 720px) { .franjas .f1, .franjas .f2, .franjas .f3 { border-radius: 18px; } }
+
+/* Menú: al pasar o en la página actual, pastilla azul como el botón de reservar */
+.menu a { padding: 11px 16px; transition: background .15s ease, color .15s ease; }
+.menu a::after { display: none; }
+.menu a:hover, .menu a[aria-current="page"] { background: var(--marino); color: var(--crema); }
+.menu a:hover i, .menu a[aria-current="page"] i { transform: none; }
+.menu a:hover .c-marino, .menu a[aria-current="page"] .c-marino { background: var(--crema); }
+@media (max-width: 1100px) { .menu a { padding-inline: 12px; } }
+@media (max-width: 960px) { .js .menu a:hover, .js .menu a[aria-current="page"] { background: var(--marino); color: var(--crema); } }
