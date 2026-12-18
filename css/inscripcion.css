@@ -202,3 +202,6 @@ html:not(.js) .anadir { display: none; }
   .js .navegacion.paso-3 .otro { order: 3; width: 100%; justify-content: center; margin-left: 0; }
   .js .navegacion.paso-3 .siguiente { margin-left: auto; }
 }
+/* Inglés: asignatura que se abrirá si hay grupo */
+.opcion.proxima .carta { border-style: dashed; }
+.opcion.proxima small { color: var(--rojo-tinta); font-weight: 700; }

@@ -1,6 +1,12 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
-<url><loc>https://academiavaldemorillo.es/</loc></url>
-<url><loc>https://academiavaldemorillo.es/aviso-legal</loc></url>
-<url><loc>https://academiavaldemorillo.es/privacidad</loc></url>
+  <url><loc>https://academiavaldemorillo.es/</loc><lastmod>2026-12-18</lastmod></url>
+  <url><loc>https://academiavaldemorillo.es/etapas</loc><lastmod>2026-12-18</lastmod></url>
+  <url><loc>https://academiavaldemorillo.es/clases</loc><lastmod>2026-12-18</lastmod></url>
+  <url><loc>https://academiavaldemorillo.es/equipo</loc><lastmod>2026-12-18</lastmod></url>
+  <url><loc>https://academiavaldemorillo.es/horario</loc><lastmod>2026-12-18</lastmod></url>
+  <url><loc>https://academiavaldemorillo.es/donde</loc><lastmod>2026-12-18</lastmod></url>
+  <url><loc>https://academiavaldemorillo.es/reservar</loc><lastmod>2026-12-18</lastmod></url>
+  <url><loc>https://academiavaldemorillo.es/aviso-legal</loc><lastmod>2026-12-18</lastmod></url>
+  <url><loc>https://academiavaldemorillo.es/privacidad</loc><lastmod>2026-12-18</lastmod></url>
 </urlset>

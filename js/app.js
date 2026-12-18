@@ -291,16 +291,27 @@ document.documentElement.classList.add("js");
   mostrar(1, false);
 })();
 
-// Mapa: solo se carga si se pide, para no meter cookies de Google sin permiso
+// Menú desplegable en móvil
 (function () {
-  const btn = document.getElementById("btn-mapa");
-  if (!btn) return;
-  btn.addEventListener("click", () => {
-    const f = document.createElement("iframe");
-    f.src = "https://maps.google.com/maps?q=Calle%20Robledo%20de%20Chavela%20115%2C%2028210%20Valdemorillo&z=16&output=embed";
-    f.title = "Mapa: Calle Robledo de Chavela 115, Valdemorillo";
-    f.loading = "lazy";
-    f.referrerPolicy = "no-referrer-when-downgrade";
-    document.getElementById("marco-mapa").replaceChildren(f);
+  const boton = document.querySelector(".menu-boton");
+  const nav = document.getElementById("menu-principal");
+  if (!boton || !nav) return;
+  const cerrar = () => { nav.classList.remove("abierta"); boton.setAttribute("aria-expanded", "false"); };
+  boton.addEventListener("click", () => {
+    const abrir = !nav.classList.contains("abierta");
+    nav.classList.toggle("abierta", abrir);
+    boton.setAttribute("aria-expanded", String(abrir));
   });
+  document.addEventListener("keydown", (e) => { if (e.key === "Escape") cerrar(); });
+  document.addEventListener("click", (e) => { if (!e.target.closest(".barra-nav")) cerrar(); });
+})();
+
+// Plano: en pantallas estrechas se acerca a la academia para que se lean las calles
+(function () {
+  const plano = document.querySelector(".plano[data-vb-movil]");
+  if (!plano) return;
+  const ancho = plano.getAttribute("viewBox"), movil = plano.dataset.vbMovil;
+  const mq = matchMedia("(max-width: 600px)");
+  const poner = () => plano.setAttribute("viewBox", mq.matches ? movil : ancho);
+  poner(); mq.addEventListener("change", poner);
 })();
